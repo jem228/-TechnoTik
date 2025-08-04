@@ -1,0 +1,2 @@
+# -TechnoTik
+me solo project
